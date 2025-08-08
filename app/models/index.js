@@ -29,6 +29,6 @@ db.Sequelize = Sequelize;
 db.sequelize = sequelize;
 
 // se crea una variable clientes que importa el modelo que esta dentro de la carpeta models/cliente.model.js
-db.producciones =  require("./cancion.model.js")(sequelize,Sequelize);
+db.canciones =  require("./cancion.model.js")(sequelize,Sequelize);
 
 module.exports = db;
